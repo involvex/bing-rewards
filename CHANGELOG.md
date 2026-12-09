@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.3.2](https://github.com/involvex/bing-rewards/compare/v3.3.1...v3.3.2) (2026-12-09)
+
+
+### chore
+
+* **release:** restore 3.3.1 and force next release as 3.3.2 ([f1caa2d](https://github.com/involvex/bing-rewards/commit/f1caa2d777bac68bde537cbcc9f4c5061ab6cded))
+
 ## [3.3.1](https://github.com/involvex/bing-rewards/compare/v3.3.0...v3.3.1) (2026-12-02)
 
 
